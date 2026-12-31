@@ -1,0 +1,23 @@
+name: 发布新机体分支
+on:
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  submit:
+    if: startsWith(github.event.issue.title, '[Robot] ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: 读取附件并检查封装
+        run: python3 -I .github/submit.py prepare
+      - name: 仅创建新分支
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I .github/submit.py publish

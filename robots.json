@@ -1,0 +1,542 @@
+[
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 平衡步兵",
+    "baseModel": 305,
+    "asset": "balance.glb",
+    "files": [
+      {
+        "file": "balance.glb",
+        "size": 11691364,
+        "sha256": "c93413682b9786803fa8817024cb323c4485ff2ae1a7f212c92c96bae777664f"
+      },
+      {
+        "file": "balance-three.glb",
+        "size": 12330796,
+        "sha256": "d7a032ec484d0114804bc04dc54dff1f171031d7914280979e783316f0a71db5"
+      },
+      {
+        "file": "hardware.json",
+        "size": 7160,
+        "sha256": "3201053171749040e9dacbbf5eec82fdcc102cd974fcd56d7097fbca85e268ed"
+      },
+      {
+        "file": "ARTINX-305-fit.zip",
+        "size": 3370345,
+        "sha256": "a40651ade180eae2e412dc10708009d554152c6e246d71d4b50816392bdca9c4"
+      },
+      {
+        "file": "ARTINX-305.soulrig",
+        "size": 11606027,
+        "sha256": "72c1b18c95fb7b86057b4c1fe0a4329a5eaa86790cbeec7a925451489ea7b925"
+      },
+      {
+        "file": "ARTINX-305.zip",
+        "size": 3370414,
+        "sha256": "069a404c8e4cc41731716c812dcc0e452fd9b028d710bf38387ea387e2c13173"
+      }
+    ],
+    "branch": "305",
+    "commit": "a80b35023f881de377d7efa2b6f04511ce0519e8"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 六轴快换重装",
+    "baseModel": 2711,
+    "asset": "robot-heavy-concept.glb",
+    "files": [
+      {
+        "file": "robot-heavy-concept.glb",
+        "size": 9546448,
+        "sha256": "10529abfc18a259d4b1b0914a7f80638f15e1e3dc4d13db0ee00a58698545770"
+      },
+      {
+        "file": "hardware.json",
+        "size": 8195,
+        "sha256": "cbb5635af45706df770529a9d79d475965cb7d04679602c7a085acfa3902bce5"
+      }
+    ],
+    "branch": "2711",
+    "commit": "e6e253b47e24f69376ec0847b2a2bd0bd6d0b885"
+  },
+  {
+    "version": 1,
+    "name": "华农26双臂魔改",
+    "baseModel": 2712,
+    "asset": "robot-heavy-dual.glb",
+    "files": [
+      {
+        "file": "robot-heavy-dual.glb",
+        "size": 8299284,
+        "sha256": "7b84ea5a94efff293379984109ac87405053d724019647b8a450031e973d3d41"
+      },
+      {
+        "file": "hardware.json",
+        "size": 9642,
+        "sha256": "3c3caf4e5c143e57518bc8a9c0f3cbc6cfadef25d0d8a8ab708dafa042cc0820"
+      }
+    ],
+    "branch": "2712",
+    "commit": "7f35558956d3d791e3013bd3c69e1c80cdb8732a"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 过洞步兵",
+    "baseModel": 2733,
+    "asset": "robot-2733-spec2027.glb",
+    "files": [
+      {
+        "file": "robot-2733-spec2027.glb",
+        "size": 4996916,
+        "sha256": "924c8e233c4574585f2602d4fddbcbd5e4072dd313ca594b211f760e8780ae04"
+      },
+      {
+        "file": "hardware.json",
+        "size": 6181,
+        "sha256": "611b405ee99462f0f6b2a6df82b269f160fe31dff1fe6041cb1ed09fda1f32c0"
+      },
+      {
+        "file": "ARTINX-2733-fit.zip",
+        "size": 1796222,
+        "sha256": "9f36140b0142920689bdbe24ad9516ee940fd2011310a7786e0d4f9eef4abd22"
+      },
+      {
+        "file": "ARTINX-2733-V.soulrig",
+        "size": 5990251,
+        "sha256": "e39db4ba3cf036d2b7136a595711e451d66ffca619efbaeb84e202b2b7e54ac5"
+      },
+      {
+        "file": "ARTINX-2733.soulrig",
+        "size": 5990227,
+        "sha256": "c8c84d79911d1629169129cdea17b38bfae5bb7be61787f9a3dae2ca14db2e50"
+      },
+      {
+        "file": "ARTINX-2733.zip",
+        "size": 1796272,
+        "sha256": "582c9dc3ed668986fc594b0cd67acd265308fa8ffe62290d5352f0eae5ec9966"
+      }
+    ],
+    "branch": "2733",
+    "commit": "070e856d8869bb63760064bd37f066712fee9482"
+  },
+  {
+    "version": 1,
+    "name": "南京理工主动悬挂步兵",
+    "baseModel": 2734,
+    "asset": "NJUST.glb",
+    "files": [
+      {
+        "file": "NJUST.glb",
+        "size": 8307176,
+        "sha256": "1366cb08fc65a3e20fe13ba908f3761acf79f48a3bcd016cf8878328492e3b6d"
+      },
+      {
+        "file": "NJUSTProvincial.glb",
+        "size": 26897820,
+        "sha256": "d2ce0b6e933de1332b4762b3d9355d143c732f38ffe5709350cfc506073c67c0"
+      },
+      {
+        "file": "NJUSTRegional.glb",
+        "size": 13002436,
+        "sha256": "67302f87602b9df422987bc2deab90b8d9cb6c0bbaf93e67340a6614f4f2ed4d"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4601,
+        "sha256": "8fe7592ab972d367cbcc8815de0b1d8d97892b25edf3bc31fd943dfd6e72613d"
+      }
+    ],
+    "branch": "2734",
+    "commit": "bc7f28ebd7f1ae61d09f6a05243feae549a0e8d9"
+  },
+  {
+    "version": 1,
+    "name": "华东理工 ORIGIN 串联腿平衡步兵",
+    "baseModel": 2735,
+    "asset": "ORIGIN.glb",
+    "files": [
+      {
+        "file": "ORIGIN.glb",
+        "size": 4394984,
+        "sha256": "f773e0081e3f770f176125248425c6e46d75240369f9028712e5a1be14f88c24"
+      },
+      {
+        "file": "hardware.json",
+        "size": 7271,
+        "sha256": "845ff60ba6b16ce0544ff5d63d4ad6cb1eb2259ef5ba72036bb7f0fd916f4be7"
+      }
+    ],
+    "branch": "2735",
+    "commit": "665fbce223f53e73ee2db546239b2f7578fd195b"
+  },
+  {
+    "version": 1,
+    "name": "华农 Taurus 过洞步兵",
+    "baseModel": 2736,
+    "asset": "Taurus3.glb",
+    "files": [
+      {
+        "file": "Taurus3.glb",
+        "size": 14894916,
+        "sha256": "5588b25bf7437b5a01fafae908d942c661af9d23527787208e0de7a5aacc0fc8"
+      },
+      {
+        "file": "Taurus3National.glb",
+        "size": 4941684,
+        "sha256": "9d86d89c6270f2e70c0ce17c71600270d842c9797cd79eda2860a2f42bc31c4b"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4297,
+        "sha256": "0485b4084eeaa308722755bdf03f6e05bc0c54f38380e1899ac90642b9fd3a6a"
+      }
+    ],
+    "branch": "2736",
+    "commit": "54f69eb41598081857d744cabd873fb16e6e9df1"
+  },
+  {
+    "version": 1,
+    "name": "嘉庚 TCR 折叠全向步兵",
+    "baseModel": 2737,
+    "asset": "TCR4.glb",
+    "files": [
+      {
+        "file": "TCR4.glb",
+        "size": 9897676,
+        "sha256": "2d1ee8237f56332c5275dca761713b84ed8cfd5dd4da78284d218af4c0e8b24c"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4075,
+        "sha256": "56521ef1a4bb2c96c5ae35af8c90de983aef63982d855c01f2273c78af0d986b"
+      }
+    ],
+    "branch": "2737",
+    "commit": "5e71389f55ec73b1542b565c2911eef461ccc454"
+  },
+  {
+    "version": 1,
+    "name": "嘉庚 TCR 四腿压缩步兵",
+    "baseModel": 2738,
+    "asset": "TCR4Leg.glb",
+    "files": [
+      {
+        "file": "TCR4Leg.glb",
+        "size": 28672456,
+        "sha256": "8b377f633d6a6de736ed27315b34fea40c517727bb5b4465878121baa346e8ab"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4100,
+        "sha256": "b7f94f990674a6bbadef609673bfe51519feb2c86827cb039e67943ae51dfcdc"
+      }
+    ],
+    "branch": "2738",
+    "commit": "6220068e8ec3d15cb7a4694151055369c28b3163"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 四机机库",
+    "baseModel": 2761,
+    "asset": "robot-2761-spec2027.glb",
+    "files": [
+      {
+        "file": "robot-2761-spec2027.glb",
+        "size": 340464,
+        "sha256": "2d7444972b4e7c833a4f939498916b0c80f8cb87b4d565680e22ac1190ac4251"
+      },
+      {
+        "file": "drone-2761-spec2027.glb",
+        "size": 158756,
+        "sha256": "570feb3fa36e79f2f63f363976df4e585f3d888228796c9198efbc0883be07af"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4348,
+        "sha256": "0d2b533715330944a217a3daef3d25a015b6279c21eb9a1e5787807a7df24d06"
+      }
+    ],
+    "branch": "2761",
+    "commit": "11258269e0e08670361e7a39ff5cd3210d7044e8"
+  },
+  {
+    "version": 1,
+    "name": "ARTINX 云隼 AS-4 四机机库",
+    "baseModel": 2764,
+    "asset": "robot-2764-spec2027.glb",
+    "files": [
+      {
+        "file": "robot-2764-spec2027.glb",
+        "size": 2129272,
+        "sha256": "d18c63c47a5929b4412d283aa69afca1d08619fcbbbb47197ca7d4bc8932c9fb"
+      },
+      {
+        "file": "drone-2764-spec2027.glb",
+        "size": 158756,
+        "sha256": "570feb3fa36e79f2f63f363976df4e585f3d888228796c9198efbc0883be07af"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4371,
+        "sha256": "55ea98de79249ecb796ba7377bfda4992de0c38a80a14f9486ce8da189a276b3"
+      }
+    ],
+    "branch": "2764",
+    "commit": "e88109d46569086546e1a13f286f78aa02b11bde"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 狗腿哨兵",
+    "baseModel": 2771,
+    "asset": "robot-2771-spec2027.glb",
+    "files": [
+      {
+        "file": "robot-2771-spec2027.glb",
+        "size": 5317604,
+        "sha256": "8ad540fc486c1ed43b5240e11130580d31f21abca73666619c687fb8bc977f71"
+      },
+      {
+        "file": "robot-2771-three.glb",
+        "size": 5957004,
+        "sha256": "62dca594dd5514d755d2ebe9f4b87ba795a93880e894360d3818171fea32efd2"
+      },
+      {
+        "file": "hardware.json",
+        "size": 6744,
+        "sha256": "68f23d2bfcccf2871678f7fde1c2c1c14e35ee5315bf2eaf39dc3846c9fd4e53"
+      },
+      {
+        "file": "ARTINX-2771-fit.zip",
+        "size": 1566236,
+        "sha256": "94f0e7d576e04bc6bb0bb3724d8fa0308cec13489b4d5cb3d6f15eabac3481f9"
+      },
+      {
+        "file": "ARTINX-2771.soulrig",
+        "size": 5779280,
+        "sha256": "285732c0e902f767b0c79b419bf772c7429c917a97bd5c735c4ccdaffe03f487"
+      },
+      {
+        "file": "ARTINX-2771.zip",
+        "size": 1566249,
+        "sha256": "1448cf731682536c254024a71ebfd0e7e3bf788e3843497f572637000abcfddf"
+      }
+    ],
+    "branch": "2771",
+    "commit": "ee2efa31c24353782684e700416f2a83c70a3beb"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 过洞大小 yaw 哨兵",
+    "baseModel": 2773,
+    "asset": "A234.glb",
+    "files": [
+      {
+        "file": "A234.glb",
+        "size": 9005224,
+        "sha256": "bf98350669113224d2b7ef8dfb1ce6aa67b2ed2bc2c74dad35c4dfc26c4eb5f9"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4209,
+        "sha256": "79470be28b4afbc5a950462a2a257a8fa4ca7c37138714215f37f923cc6c9a5d"
+      },
+      {
+        "file": "ARTINX-2773-fit.zip",
+        "size": 2375281,
+        "sha256": "88caf96b3e7773e390414a00649b9ca6a8fdbb22ed8db7fe19dba10b717482ec"
+      },
+      {
+        "file": "ARTINX-2773.soulrig",
+        "size": 7685946,
+        "sha256": "c5760cb9822843ce7b746cdc1729bc6d0259462da8e3c219acccafb28eedf43a"
+      },
+      {
+        "file": "ARTINX-2773.zip",
+        "size": 2375403,
+        "sha256": "87ddb2004c46a9d9921f5b09ced0fad21367c3923989a6370fa7cc321a74bd7a"
+      }
+    ],
+    "branch": "2773",
+    "commit": "ef89cabf59ee60a0091e81fa5194d29d07ae2c51"
+  },
+  {
+    "version": 1,
+    "name": "东北大学 TDT 四轴越隧哨兵",
+    "baseModel": 2774,
+    "asset": "TDT.glb",
+    "files": [
+      {
+        "file": "TDT.glb",
+        "size": 4766248,
+        "sha256": "d8ec99cf2f199a75a2b3d117fe462c56a4d131dc18d858cd8fabd7022c058781"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4373,
+        "sha256": "74480d26f1d8547445f485568dbc9675309789bd5d3aad3207e276a830311b83"
+      },
+      {
+        "file": "ARTINX-2774-V.soulrig",
+        "size": 7778061,
+        "sha256": "ff26943faa78dd004b16df6b8e2ff67b57c284350098182d9df656b357f678a5"
+      },
+      {
+        "file": "ARTINX-2774.soulrig",
+        "size": 7778041,
+        "sha256": "7597482097802bdcac3f979210c05c02388fe5c04921e8f2698d9ead469d0133"
+      },
+      {
+        "file": "ARTINX-2774.zip",
+        "size": 1946380,
+        "sha256": "1ece1c8c0de3facce9d2d5ed9f3442f911a7da33bdf54f0edcb2558ab6e5aed5"
+      }
+    ],
+    "branch": "2774",
+    "commit": "43e69294d56ffa832ce041090d3fae8cf4c1bd2e"
+  },
+  {
+    "version": 1,
+    "name": "华农 Taurus 过洞哨兵",
+    "baseModel": 2775,
+    "asset": "Taurus7.glb",
+    "files": [
+      {
+        "file": "Taurus7.glb",
+        "size": 4847784,
+        "sha256": "6335a5129a578549cd1878cabe8aead46ca58fba74497c63910e8b1dba2eb261"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4248,
+        "sha256": "01343a68c881dec2d8841a4b8f010d18d0f9c04d4fcc8e05cfa3822bce966ca2"
+      }
+    ],
+    "branch": "2775",
+    "commit": "d19c3c8a3a7b5054ad1a94c39589bfdd7cb7a572"
+  },
+  {
+    "version": 1,
+    "name": "北理工追梦变形哨兵",
+    "baseModel": 2776,
+    "asset": "DreamChaser7.glb",
+    "files": [
+      {
+        "file": "DreamChaser7.glb",
+        "size": 12101468,
+        "sha256": "85fa9d50f5efabb2e88d618140a647fab9dc9809b51bb2e030a1e0d1423d0842"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4334,
+        "sha256": "278332e0163b21aa3d458551103fa9a362b8af9f150f0db0ea51546244dbe656"
+      }
+    ],
+    "branch": "2776",
+    "commit": "857a99e776a21c61746eea4bda9f4a6d34c317f3"
+  },
+  {
+    "version": 1,
+    "name": "华农 Taurus 过洞步兵 · 国赛 · 大小 Yaw",
+    "baseModel": 2736,
+    "asset": "Taurus3National.glb",
+    "files": [
+      {
+        "file": "Taurus3National.glb",
+        "size": 4941684,
+        "sha256": "9d86d89c6270f2e70c0ce17c71600270d842c9797cd79eda2860a2f42bc31c4b"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4305,
+        "sha256": "b45a1435435ef808cafc4b800b055bc6ccef56e1dc4b5e4248d8d908ea9ff1c6"
+      }
+    ],
+    "skin": "taurus-national",
+    "branch": "taurus-national",
+    "commit": "4ae565e95cf8ae453956cb199665f99ab2923bcb"
+  },
+  {
+    "version": 1,
+    "name": "南京理工主动悬挂步兵 · 省赛 · 丝杆舵轮",
+    "baseModel": 2734,
+    "asset": "NJUSTProvincial.glb",
+    "files": [
+      {
+        "file": "NJUSTProvincial.glb",
+        "size": 26897820,
+        "sha256": "d2ce0b6e933de1332b4762b3d9355d143c732f38ffe5709350cfc506073c67c0"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4402,
+        "sha256": "1405b50372d3a5ff76177c136d93adfd22fc855d8efc8eb0d941db8b43acf130"
+      }
+    ],
+    "skin": "njust-provincial",
+    "branch": "njust-provincial",
+    "commit": "4681915cb3b793bd8a9f6cc388361a4054dc4eeb"
+  },
+  {
+    "version": 1,
+    "name": "南京理工主动悬挂步兵 · 分区赛 · 直驱全向轮",
+    "baseModel": 2734,
+    "asset": "NJUSTRegional.glb",
+    "files": [
+      {
+        "file": "NJUSTRegional.glb",
+        "size": 13002436,
+        "sha256": "67302f87602b9df422987bc2deab90b8d9cb6c0bbaf93e67340a6614f4f2ed4d"
+      },
+      {
+        "file": "hardware.json",
+        "size": 4402,
+        "sha256": "2850519fde8319d244d24bc581d33e91c24e50fa4bb8511d2a38c8e33d770d6d"
+      }
+    ],
+    "skin": "njust-regional",
+    "branch": "njust-regional",
+    "commit": "9afd00a5566da338d8cf5b56450041347622d075"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 狗腿哨兵 · 三摩擦",
+    "baseModel": 2771,
+    "asset": "robot-2771-three.glb",
+    "files": [
+      {
+        "file": "robot-2771-three.glb",
+        "size": 5957004,
+        "sha256": "62dca594dd5514d755d2ebe9f4b87ba795a93880e894360d3818171fea32efd2"
+      },
+      {
+        "file": "hardware.json",
+        "size": 6522,
+        "sha256": "1dd6c02cb738fe20d98661e0bc9e54212380a0bf6d8d5e0a0ec8696b14081ea1"
+      }
+    ],
+    "skin": "dogleg-three",
+    "branch": "dogleg-three",
+    "commit": "3ca5b5d771171a3300472cad75ecdf7a26d514bf"
+  },
+  {
+    "version": 1,
+    "name": "南方科技大学ARTINX 27 平衡步兵 · 三摩擦",
+    "baseModel": 305,
+    "asset": "balance-three.glb",
+    "files": [
+      {
+        "file": "balance-three.glb",
+        "size": 12330796,
+        "sha256": "d7a032ec484d0114804bc04dc54dff1f171031d7914280979e783316f0a71db5"
+      },
+      {
+        "file": "hardware.json",
+        "size": 6959,
+        "sha256": "686dcf1a2cc219da45760644198ac5e488e4629f71a0299f33d3359c7de750b6"
+      }
+    ],
+    "skin": "balance-three",
+    "branch": "balance-three",
+    "commit": "9040550b7cb91f422a81839c530b1159b776a551"
+  }
+]
