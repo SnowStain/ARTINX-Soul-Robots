@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "南京理工主动悬挂步兵 · 分区赛 · 直驱全向轮",
+  "baseModel": 2734,
+  "asset": "NJUSTRegional.glb",
+  "files": [
+    {
+      "file": "NJUSTRegional.glb",
+      "size": 13002436,
+      "sha256": "67302f87602b9df422987bc2deab90b8d9cb6c0bbaf93e67340a6614f4f2ed4d"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4402,
+      "sha256": "2850519fde8319d244d24bc581d33e91c24e50fa4bb8511d2a38c8e33d770d6d"
+    }
+  ],
+  "skin": "njust-regional"
+}
