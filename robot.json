@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "华农 Taurus 过洞步兵 · 国赛 · 大小 Yaw",
+  "baseModel": 2736,
+  "asset": "Taurus3National.glb",
+  "files": [
+    {
+      "file": "Taurus3National.glb",
+      "size": 4941684,
+      "sha256": "9d86d89c6270f2e70c0ce17c71600270d842c9797cd79eda2860a2f42bc31c4b"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4305,
+      "sha256": "b45a1435435ef808cafc4b800b055bc6ccef56e1dc4b5e4248d8d908ea9ff1c6"
+    }
+  ],
+  "skin": "taurus-national"
+}
