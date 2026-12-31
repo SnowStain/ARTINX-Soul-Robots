@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 过洞步兵",
+  "baseModel": 2733,
+  "asset": "robot-2733-spec2027.glb",
+  "files": [
+    {
+      "file": "robot-2733-spec2027.glb",
+      "size": 4996916,
+      "sha256": "924c8e233c4574585f2602d4fddbcbd5e4072dd313ca594b211f760e8780ae04"
+    },
+    {
+      "file": "hardware.json",
+      "size": 6181,
+      "sha256": "611b405ee99462f0f6b2a6df82b269f160fe31dff1fe6041cb1ed09fda1f32c0"
+    },
+    {
+      "file": "ARTINX-2733-fit.zip",
+      "size": 1796222,
+      "sha256": "9f36140b0142920689bdbe24ad9516ee940fd2011310a7786e0d4f9eef4abd22"
+    },
+    {
+      "file": "ARTINX-2733-V.soulrig",
+      "size": 5990251,
+      "sha256": "e39db4ba3cf036d2b7136a595711e451d66ffca619efbaeb84e202b2b7e54ac5"
+    },
+    {
+      "file": "ARTINX-2733.soulrig",
+      "size": 5990227,
+      "sha256": "c8c84d79911d1629169129cdea17b38bfae5bb7be61787f9a3dae2ca14db2e50"
+    },
+    {
+      "file": "ARTINX-2733.zip",
+      "size": 1796272,
+      "sha256": "582c9dc3ed668986fc594b0cd67acd265308fa8ffe62290d5352f0eae5ec9966"
+    }
+  ]
+}
