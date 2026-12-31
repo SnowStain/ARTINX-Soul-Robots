@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "嘉庚 TCR 四腿压缩步兵",
+  "baseModel": 2738,
+  "asset": "TCR4Leg.glb",
+  "files": [
+    {
+      "file": "TCR4Leg.glb",
+      "size": 28672456,
+      "sha256": "8b377f633d6a6de736ed27315b34fea40c517727bb5b4465878121baa346e8ab"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4100,
+      "sha256": "b7f94f990674a6bbadef609673bfe51519feb2c86827cb039e67943ae51dfcdc"
+    }
+  ]
+}
