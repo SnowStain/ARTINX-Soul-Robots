@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "北理工追梦变形哨兵",
+  "baseModel": 2776,
+  "asset": "DreamChaser7.glb",
+  "files": [
+    {
+      "file": "DreamChaser7.glb",
+      "size": 12101468,
+      "sha256": "85fa9d50f5efabb2e88d618140a647fab9dc9809b51bb2e030a1e0d1423d0842"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4334,
+      "sha256": "278332e0163b21aa3d458551103fa9a362b8af9f150f0db0ea51546244dbe656"
+    }
+  ]
+}
