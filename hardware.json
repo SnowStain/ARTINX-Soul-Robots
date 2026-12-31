@@ -1,0 +1,183 @@
+{
+  "model": {
+    "slot": 2734,
+    "role": "infantry",
+    "friction_wheels": 2,
+    "name": "南京理工主动悬挂步兵",
+    "focus": "省赛丝杆舵轮、分区赛直驱全向轮、国赛无悬挂全向轮，MG4010 平行四连杆云台",
+    "revision": "construction-2027-v1",
+    "asset": "/assets/rm27/NJUST.glb",
+    "bare_mass_kg": 21.1,
+    "referee_mass_kg": 3.25,
+    "mass_kg": 24.35,
+    "battery_wh": 260,
+    "voltage_v": 24,
+    "stowed_m": [
+      0.519902,
+      0.519902,
+      0.30583
+    ],
+    "extended_m": [
+      0.588892,
+      0.588892,
+      0.30583
+    ],
+    "chassis_size_m": [
+      0.382,
+      0.362,
+      0.09
+    ],
+    "ground_clearance_m": 0.106,
+    "com_m": [
+      0,
+      0,
+      0.13
+    ],
+    "wheelbase_m": 0.371409499,
+    "track_m": 0.371409499,
+    "wheel_radius_m": 0.065,
+    "wheel_width_m": 0.043,
+    "chassis_type": "omni",
+    "speed_reference_mps": 5.0,
+    "tire_friction": 0.9,
+    "lateral_friction_ratio": 0.75,
+    "drive_efficiency": 0.85,
+    "rolling_resistance": 0.025,
+    "drag_area_m2": 0.18,
+    "motor_force_max_n": 105,
+    "brake_force_max_n": 220,
+    "yaw_torque_max_nm": 8,
+    "velocity_gain_per_s": 4,
+    "yaw_gain_per_s": 5,
+    "suspension_rest_m": 0.09,
+    "suspension_travel_m": 0.06,
+    "suspension_static_compression_m": 0.018,
+    "suspension_sag_m": 0.035,
+    "suspension_free_length_m": 0.107,
+    "suspension_stiffness_npm": 1706.239,
+    "suspension_damping_nspm": 127.394,
+    "inertia_kgm2": [
+      0.5081,
+      0.5081,
+      1.01458
+    ],
+    "supercap_nominal_j": 1800,
+    "supercap_max_current_a": 12,
+    "chassis_profile": "hp",
+    "weapon_profile": "burst",
+    "armor_count": 4,
+    "armor_width_m": 0.135,
+    "armor_height_m": 0.125,
+    "armor_center_z_m": 0.153329371,
+    "armor_inset_m": 0,
+    "armor_normal_to_up_deg": 75,
+    "armor_mount_offset_m": 0,
+    "armor_hit_face_offset_m": 0.009,
+    "turret_yaw_rate_rad_s": 5.5,
+    "turret_pitch_rate_rad_s": 2.5,
+    "pitch_limits_rad": [
+      -0.1658062789394613,
+      0.6108652381980153
+    ],
+    "muzzle_z_m": 0.27533,
+    "muzzle_reach_m": 0.20383,
+    "trigger_interval_s": 0.05,
+    "finish_gloss_gs": 20,
+    "contact_restitution": 0.08,
+    "source_status": "Alliance RM26 national assembly with two selectable tournament appearances. Shared 2027 game hardware profile. See scripts/rm26/README.md.",
+    "coast_friction": 0.22,
+    "transform_allowed": true,
+    "folded_muzzle_z_m": 0.20533,
+    "folded_height_m": 0.23583,
+    "transform_time_s": 0.75,
+    "name_en": "NJUST Active Suspension Infantry",
+    "focus_en": "Omni wheels, active suspension and side-mounted video transmitter",
+    "arm_count": 0,
+    "rotor_count": 0,
+    "capabilities": {
+      "deployment": false,
+      "transformation": true,
+      "jump": false,
+      "self_righting": false,
+      "tunnel": true,
+      "arms": 0,
+      "drive": "omni",
+      "launcher": "one_17mm",
+      "drones": 0,
+      "step_climb_m": 0
+    },
+    "step_climb_m": 0,
+    "referee_modules": [
+      "main_controller",
+      "power_management",
+      "light_bar",
+      "small_armor_x4",
+      "speed_17mm",
+      "video_transmitter",
+      "field_interaction",
+      "positioning",
+      "uv_charger",
+      "supercap_manager"
+    ],
+    "launcher": "one_17mm",
+    "muzzle_speed_mps": 24.6,
+    "season": "2027",
+    "deploy_allowed": false,
+    "charge_receiver": false,
+    "hero_profile": "ranged",
+    "seasons": {
+      "2026": {
+        "legal": false,
+        "role": "infantry",
+        "issues": [
+          {
+            "code": "season",
+            "zh": "仅在 2027 模拟对局开放",
+            "en": "2027 simulation only"
+          }
+        ]
+      },
+      "2027": {
+        "legal": true,
+        "role": "infantry",
+        "issues": []
+      }
+    },
+    "initial_stats": {
+      "hp": 200,
+      "power_w": 45,
+      "max_heat": 40,
+      "cooling": 12,
+      "damage": 20,
+      "ammo": 0
+    },
+    "initial_stats_by_season": {
+      "2027": {
+        "hp": 200,
+        "power_w": 45,
+        "max_heat": 40,
+        "cooling": 12,
+        "damage": 20,
+        "ammo": 0
+      }
+    }
+  },
+  "skins": [
+    {
+      "id": "njust-provincial",
+      "name": "省赛 · 丝杆舵轮",
+      "base_model": 2734,
+      "forward": "+x",
+      "asset": "/assets/rm27/NJUSTProvincial.glb",
+      "builtin": true
+    },
+    {
+      "id": "njust-regional",
+      "name": "分区赛 · 直驱全向轮",
+      "base_model": 2734,
+      "forward": "+x",
+      "asset": "/assets/rm27/NJUSTRegional.glb",
+      "builtin": true
+    }
+  ]
+}

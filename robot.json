@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "南京理工主动悬挂步兵",
+  "baseModel": 2734,
+  "asset": "NJUST.glb",
+  "files": [
+    {
+      "file": "NJUST.glb",
+      "size": 8307176,
+      "sha256": "1366cb08fc65a3e20fe13ba908f3761acf79f48a3bcd016cf8878328492e3b6d"
+    },
+    {
+      "file": "NJUSTProvincial.glb",
+      "size": 26897820,
+      "sha256": "d2ce0b6e933de1332b4762b3d9355d143c732f38ffe5709350cfc506073c67c0"
+    },
+    {
+      "file": "NJUSTRegional.glb",
+      "size": 13002436,
+      "sha256": "67302f87602b9df422987bc2deab90b8d9cb6c0bbaf93e67340a6614f4f2ed4d"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4601,
+      "sha256": "8fe7592ab972d367cbcc8815de0b1d8d97892b25edf3bc31fd943dfd6e72613d"
+    },
+    {
+      "file": "ARTINX-2734.zip",
+      "size": 3013142,
+      "sha256": "0218aa9e817791dd75f0453600f9b12cef25a4a3c126b1db3f5ce93d5e48f088"
+    },
+    {
+      "file": "ARTINX-2734.soulrig",
+      "size": 11468311,
+      "sha256": "65a103a8e8e4ca761289c65da68c2718fb156c82a4ba51e3b48a6355ba5b5333"
+    },
+    {
+      "file": "NJUST-2734-Optics-K.soulrig",
+      "size": 11468700,
+      "sha256": "d39cac3310e9f9557877535c553ce6042dfc7c5f5adc9d359337604e4d09dcdb"
+    }
+  ]
+}
