@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 狗腿哨兵",
+  "baseModel": 2771,
+  "asset": "robot-2771-spec2027.glb",
+  "files": [
+    {
+      "file": "robot-2771-spec2027.glb",
+      "size": 5317604,
+      "sha256": "8ad540fc486c1ed43b5240e11130580d31f21abca73666619c687fb8bc977f71"
+    },
+    {
+      "file": "robot-2771-three.glb",
+      "size": 5957004,
+      "sha256": "62dca594dd5514d755d2ebe9f4b87ba795a93880e894360d3818171fea32efd2"
+    },
+    {
+      "file": "hardware.json",
+      "size": 6744,
+      "sha256": "68f23d2bfcccf2871678f7fde1c2c1c14e35ee5315bf2eaf39dc3846c9fd4e53"
+    },
+    {
+      "file": "ARTINX-2771-fit.zip",
+      "size": 1566236,
+      "sha256": "94f0e7d576e04bc6bb0bb3724d8fa0308cec13489b4d5cb3d6f15eabac3481f9"
+    },
+    {
+      "file": "ARTINX-2771.soulrig",
+      "size": 5779280,
+      "sha256": "285732c0e902f767b0c79b419bf772c7429c917a97bd5c735c4ccdaffe03f487"
+    },
+    {
+      "file": "ARTINX-2771.zip",
+      "size": 1566249,
+      "sha256": "1448cf731682536c254024a71ebfd0e7e3bf788e3843497f572637000abcfddf"
+    }
+  ]
+}
