@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 四机机库",
+  "baseModel": 2761,
+  "asset": "robot-2761-spec2027.glb",
+  "files": [
+    {
+      "file": "robot-2761-spec2027.glb",
+      "size": 340464,
+      "sha256": "2d7444972b4e7c833a4f939498916b0c80f8cb87b4d565680e22ac1190ac4251"
+    },
+    {
+      "file": "drone-2761-spec2027.glb",
+      "size": 158756,
+      "sha256": "570feb3fa36e79f2f63f363976df4e585f3d888228796c9198efbc0883be07af"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4348,
+      "sha256": "0d2b533715330944a217a3daef3d25a015b6279c21eb9a1e5787807a7df24d06"
+    }
+  ]
+}
