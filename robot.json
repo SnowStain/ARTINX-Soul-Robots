@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 平衡步兵 · 三摩擦",
+  "baseModel": 305,
+  "asset": "balance-three.glb",
+  "files": [
+    {
+      "file": "balance-three.glb",
+      "size": 12330796,
+      "sha256": "d7a032ec484d0114804bc04dc54dff1f171031d7914280979e783316f0a71db5"
+    },
+    {
+      "file": "hardware.json",
+      "size": 6959,
+      "sha256": "686dcf1a2cc219da45760644198ac5e488e4629f71a0299f33d3359c7de750b6"
+    }
+  ],
+  "skin": "balance-three"
+}
