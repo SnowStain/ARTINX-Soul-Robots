@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "东北大学 TDT 四轴越隧哨兵",
+  "baseModel": 2774,
+  "asset": "TDT.glb",
+  "files": [
+    {
+      "file": "TDT.glb",
+      "size": 4766248,
+      "sha256": "d8ec99cf2f199a75a2b3d117fe462c56a4d131dc18d858cd8fabd7022c058781"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4373,
+      "sha256": "74480d26f1d8547445f485568dbc9675309789bd5d3aad3207e276a830311b83"
+    },
+    {
+      "file": "ARTINX-2774-V.soulrig",
+      "size": 7778061,
+      "sha256": "ff26943faa78dd004b16df6b8e2ff67b57c284350098182d9df656b357f678a5"
+    },
+    {
+      "file": "ARTINX-2774.soulrig",
+      "size": 7778041,
+      "sha256": "7597482097802bdcac3f979210c05c02388fe5c04921e8f2698d9ead469d0133"
+    },
+    {
+      "file": "ARTINX-2774.zip",
+      "size": 1946380,
+      "sha256": "1ece1c8c0de3facce9d2d5ed9f3442f911a7da33bdf54f0edcb2558ab6e5aed5"
+    }
+  ]
+}

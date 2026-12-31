@@ -1,0 +1,168 @@
+{
+  "model": {
+    "slot": 2774,
+    "role": "sentry",
+    "friction_wheels": 3,
+    "name": "东北大学 TDT 四轴越隧哨兵",
+    "focus": "全向轮底盘，双偏航、横滚和俯仰联动，背舱保持水平",
+    "revision": "construction-2027-v1",
+    "asset": "/assets/rm27/TDT.glb",
+    "bare_mass_kg": 23.9,
+    "referee_mass_kg": 3.25,
+    "mass_kg": 27.15,
+    "battery_wh": 290,
+    "voltage_v": 24,
+    "stowed_m": [
+      0.648513,
+      0.596647,
+      0.244000001
+    ],
+    "extended_m": [
+      0.67026,
+      0.67026,
+      0.474149
+    ],
+    "chassis_size_m": [
+      0.437,
+      0.397,
+      0.087
+    ],
+    "ground_clearance_m": 0.0345,
+    "com_m": [
+      0,
+      0,
+      0.175
+    ],
+    "wheelbase_m": 0.432,
+    "track_m": 0.406,
+    "wheel_radius_m": 0.078,
+    "wheel_width_m": 0.03998,
+    "chassis_type": "omni",
+    "speed_reference_mps": 3.9,
+    "tire_friction": 0.9,
+    "lateral_friction_ratio": 0.75,
+    "drive_efficiency": 0.85,
+    "rolling_resistance": 0.025,
+    "drag_area_m2": 0.18,
+    "motor_force_max_n": 105,
+    "brake_force_max_n": 220,
+    "yaw_torque_max_nm": 8,
+    "velocity_gain_per_s": 4,
+    "yaw_gain_per_s": 5,
+    "suspension_rest_m": 0.09,
+    "suspension_travel_m": 0.06,
+    "suspension_static_compression_m": 0.018,
+    "suspension_sag_m": 0.035,
+    "suspension_free_length_m": 0.107,
+    "suspension_stiffness_npm": 1902.439,
+    "suspension_damping_nspm": 142.043,
+    "inertia_kgm2": [
+      0.68803,
+      0.68803,
+      1.36881
+    ],
+    "supercap_nominal_j": 1800,
+    "supercap_max_current_a": 12,
+    "chassis_profile": "hp",
+    "weapon_profile": "cooling",
+    "armor_count": 4,
+    "armor_width_m": 0.135,
+    "armor_height_m": 0.125,
+    "armor_center_z_m": 0.105,
+    "armor_inset_m": 0,
+    "armor_normal_to_up_deg": 75,
+    "armor_mount_offset_m": 0,
+    "armor_hit_face_offset_m": 0.009,
+    "turret_yaw_rate_rad_s": 8.0,
+    "turret_pitch_rate_rad_s": 3.0,
+    "pitch_limits_rad": [
+      -0.17453292519943295,
+      0.6108652381980153
+    ],
+    "muzzle_z_m": 0.362,
+    "muzzle_reach_m": 0.159,
+    "trigger_interval_s": 0.05,
+    "finish_gloss_gs": 20,
+    "contact_restitution": 0.08,
+    "source_status": "Simulator adaptation of the supplied NEU TDT footage F009, F815, F885 and F979-991. Dimensions from the td75-cross visual rig. Dynamics, controls and referee presets inherited from A234, not official performance or construction certification.",
+    "coast_friction": 0.22,
+    "name_en": "Northeastern University TDT Four-Axis Sentry",
+    "focus_en": "Dual yaw, roll and pitch with a level rear bay",
+    "transform_allowed": true,
+    "arm_count": 0,
+    "rotor_count": 0,
+    "capabilities": {
+      "deployment": false,
+      "transformation": true,
+      "jump": false,
+      "self_righting": false,
+      "tunnel": true,
+      "arms": 0,
+      "drive": "omni",
+      "launcher": "one_17mm",
+      "drones": 0,
+      "step_climb_m": 0
+    },
+    "seasons": {
+      "2026": {
+        "legal": false,
+        "role": "sentry",
+        "issues": [
+          {
+            "code": "role",
+            "zh": "2026版本未启用哨兵，7号按步兵规则出场",
+            "en": "The 2026 adaptation fields slot 7 as an infantry robot, not a sentry"
+          }
+        ]
+      },
+      "2027": {
+        "legal": true,
+        "role": "sentry",
+        "issues": []
+      }
+    },
+    "step_climb_m": 0,
+    "referee_modules": [
+      "main_controller",
+      "power_management",
+      "light_bar",
+      "small_armor_x4",
+      "speed_17mm",
+      "field_interaction",
+      "positioning",
+      "uv_charger",
+      "supercap_manager",
+      "video_transmitter"
+    ],
+    "launcher": "one_17mm",
+    "muzzle_speed_mps": 24.6,
+    "control": "automatic",
+    "magazine_capacity": 700,
+    "season": "2027",
+    "deploy_allowed": false,
+    "charge_receiver": false,
+    "hero_profile": "ranged",
+    "transform_time_s": 0.4,
+    "folded_height_m": 0.244000001,
+    "folded_muzzle_z_m": 0.186,
+    "initial_stats": {
+      "hp": 400,
+      "power_w": 100,
+      "max_heat": 260,
+      "cooling": 30,
+      "damage": 20,
+      "ammo": 300
+    },
+    "initial_stats_by_season": {
+      "2027": {
+        "hp": 400,
+        "power_w": 100,
+        "max_heat": 260,
+        "cooling": 30,
+        "damage": 20,
+        "ammo": 300
+      }
+    }
+  },
+  "skins": []
+}
