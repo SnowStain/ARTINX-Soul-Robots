@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 过洞大小 yaw 哨兵",
+  "baseModel": 2773,
+  "asset": "A234.glb",
+  "files": [
+    {
+      "file": "A234.glb",
+      "size": 9005224,
+      "sha256": "bf98350669113224d2b7ef8dfb1ce6aa67b2ed2bc2c74dad35c4dfc26c4eb5f9"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4209,
+      "sha256": "79470be28b4afbc5a950462a2a257a8fa4ca7c37138714215f37f923cc6c9a5d"
+    },
+    {
+      "file": "ARTINX-2773-fit.zip",
+      "size": 2375281,
+      "sha256": "88caf96b3e7773e390414a00649b9ca6a8fdbb22ed8db7fe19dba10b717482ec"
+    },
+    {
+      "file": "ARTINX-2773.soulrig",
+      "size": 7685946,
+      "sha256": "c5760cb9822843ce7b746cdc1729bc6d0259462da8e3c219acccafb28eedf43a"
+    },
+    {
+      "file": "ARTINX-2773.zip",
+      "size": 2375403,
+      "sha256": "87ddb2004c46a9d9921f5b09ced0fad21367c3923989a6370fa7cc321a74bd7a"
+    }
+  ]
+}
