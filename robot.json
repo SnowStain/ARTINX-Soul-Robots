@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "ARTINX 云隼 AS-4 四机机库",
+  "baseModel": 2764,
+  "asset": "robot-2764-spec2027.glb",
+  "files": [
+    {
+      "file": "robot-2764-spec2027.glb",
+      "size": 2129272,
+      "sha256": "d18c63c47a5929b4412d283aa69afca1d08619fcbbbb47197ca7d4bc8932c9fb"
+    },
+    {
+      "file": "drone-2764-spec2027.glb",
+      "size": 158756,
+      "sha256": "570feb3fa36e79f2f63f363976df4e585f3d888228796c9198efbc0883be07af"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4371,
+      "sha256": "55ea98de79249ecb796ba7377bfda4992de0c38a80a14f9486ce8da189a276b3"
+    }
+  ]
+}
