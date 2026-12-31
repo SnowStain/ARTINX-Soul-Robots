@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "华农26双臂魔改",
+  "baseModel": 2712,
+  "asset": "robot-heavy-dual.glb",
+  "files": [
+    {
+      "file": "robot-heavy-dual.glb",
+      "size": 8299284,
+      "sha256": "7b84ea5a94efff293379984109ac87405053d724019647b8a450031e973d3d41"
+    },
+    {
+      "file": "hardware.json",
+      "size": 9642,
+      "sha256": "3c3caf4e5c143e57518bc8a9c0f3cbc6cfadef25d0d8a8ab708dafa042cc0820"
+    }
+  ]
+}
