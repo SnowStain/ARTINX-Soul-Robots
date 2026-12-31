@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "华农 Taurus 过洞步兵",
+  "baseModel": 2736,
+  "asset": "Taurus3.glb",
+  "files": [
+    {
+      "file": "Taurus3.glb",
+      "size": 14894916,
+      "sha256": "5588b25bf7437b5a01fafae908d942c661af9d23527787208e0de7a5aacc0fc8"
+    },
+    {
+      "file": "Taurus3National.glb",
+      "size": 4941684,
+      "sha256": "9d86d89c6270f2e70c0ce17c71600270d842c9797cd79eda2860a2f42bc31c4b"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4297,
+      "sha256": "0485b4084eeaa308722755bdf03f6e05bc0c54f38380e1899ac90642b9fd3a6a"
+    }
+  ]
+}
