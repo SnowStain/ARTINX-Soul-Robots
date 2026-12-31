@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 六轴快换重装",
+  "baseModel": 2711,
+  "asset": "robot-heavy-concept.glb",
+  "files": [
+    {
+      "file": "robot-heavy-concept.glb",
+      "size": 9546448,
+      "sha256": "10529abfc18a259d4b1b0914a7f80638f15e1e3dc4d13db0ee00a58698545770"
+    },
+    {
+      "file": "hardware.json",
+      "size": 8195,
+      "sha256": "cbb5635af45706df770529a9d79d475965cb7d04679602c7a085acfa3902bce5"
+    }
+  ]
+}
