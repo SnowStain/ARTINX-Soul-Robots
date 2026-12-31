@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "华农 Taurus 过洞哨兵",
+  "baseModel": 2775,
+  "asset": "Taurus7.glb",
+  "files": [
+    {
+      "file": "Taurus7.glb",
+      "size": 4847784,
+      "sha256": "6335a5129a578549cd1878cabe8aead46ca58fba74497c63910e8b1dba2eb261"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4248,
+      "sha256": "01343a68c881dec2d8841a4b8f010d18d0f9c04d4fcc8e05cfa3822bce966ca2"
+    }
+  ]
+}
