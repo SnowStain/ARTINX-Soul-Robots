@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "华东理工 ORIGIN 串联腿平衡步兵",
+  "baseModel": 2735,
+  "asset": "ORIGIN.glb",
+  "files": [
+    {
+      "file": "ORIGIN.glb",
+      "size": 4394984,
+      "sha256": "f773e0081e3f770f176125248425c6e46d75240369f9028712e5a1be14f88c24"
+    },
+    {
+      "file": "hardware.json",
+      "size": 7271,
+      "sha256": "845ff60ba6b16ce0544ff5d63d4ad6cb1eb2259ef5ba72036bb7f0fd916f4be7"
+    }
+  ]
+}

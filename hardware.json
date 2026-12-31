@@ -1,0 +1,278 @@
+{
+  "model": {
+    "slot": 2735,
+    "role": "infantry",
+    "friction_wheels": 2,
+    "name": "华东理工 ORIGIN 串联腿平衡步兵",
+    "focus": "双轮平衡时可普通跳、大跳和登阶，后撑降姿过洞",
+    "revision": "construction-2027-v1",
+    "asset": "/assets/rm27/ORIGIN.glb",
+    "bare_mass_kg": 19.8,
+    "referee_mass_kg": 3.25,
+    "mass_kg": 23.05,
+    "battery_wh": 260,
+    "voltage_v": 24,
+    "stowed_m": [
+      0.504,
+      0.527618,
+      0.32885
+    ],
+    "extended_m": [
+      0.65458,
+      0.527618,
+      0.395361
+    ],
+    "chassis_size_m": [
+      0.432,
+      0.477,
+      0.104
+    ],
+    "ground_clearance_m": 0.116,
+    "com_m": [
+      -0.014,
+      0,
+      0.168
+    ],
+    "wheelbase_m": 0,
+    "track_m": 0.393878333,
+    "wheel_radius_m": 0.055,
+    "wheel_width_m": 0.026,
+    "chassis_type": "wheel_legged",
+    "speed_reference_mps": 5.0,
+    "tire_friction": 1.0,
+    "lateral_friction_ratio": 1.0,
+    "drive_efficiency": 0.8,
+    "rolling_resistance": 0.015,
+    "drag_area_m2": 0.18,
+    "motor_force_max_n": 170,
+    "brake_force_max_n": 220,
+    "yaw_torque_max_nm": 8,
+    "velocity_gain_per_s": 4,
+    "yaw_gain_per_s": 5,
+    "suspension_rest_m": 0.09,
+    "suspension_travel_m": 0.06,
+    "suspension_static_compression_m": 0.018,
+    "suspension_sag_m": 0.035,
+    "suspension_free_length_m": 0.107,
+    "suspension_stiffness_npm": 1706.239,
+    "suspension_damping_nspm": 127.394,
+    "inertia_kgm2": [
+      0.2766,
+      0.36649,
+      0.58777
+    ],
+    "supercap_nominal_j": 1800,
+    "supercap_max_current_a": 12,
+    "chassis_profile": "power",
+    "weapon_profile": "burst",
+    "armor_count": 4,
+    "armor_width_m": 0.135,
+    "armor_height_m": 0.125,
+    "armor_center_z_m": 0.167329371,
+    "armor_inset_m": 0,
+    "armor_normal_to_up_deg": 75,
+    "armor_mount_offset_m": 0,
+    "armor_hit_face_offset_m": 0.009,
+    "turret_yaw_rate_rad_s": 5.5,
+    "turret_pitch_rate_rad_s": 2.5,
+    "pitch_limits_rad": [
+      -0.1658062789394613,
+      0.6108652381980153
+    ],
+    "muzzle_z_m": 0.2708,
+    "muzzle_reach_m": 0.218,
+    "trigger_interval_s": 0.05,
+    "finish_gloss_gs": 20,
+    "contact_restitution": 0.08,
+    "source_status": "Video-fitted simulation geometry. Existing 305 balance drive and 2027 infantry profile. No physical inspection or manufacturer performance data.",
+    "coast_friction": 0.22,
+    "transform_allowed": true,
+    "folded_muzzle_z_m": 0.196895867,
+    "folded_height_m": 0.24953,
+    "transform_time_s": 1.25,
+    "name_en": "ECUST ORIGIN Serial-Leg Infantry",
+    "focus_en": "Normal and high jumps and step climbing in balance stance, trailing support for tunnels",
+    "arm_count": 0,
+    "rotor_count": 0,
+    "capabilities": {
+      "deployment": false,
+      "transformation": true,
+      "jump": true,
+      "self_righting": true,
+      "tunnel": true,
+      "arms": 0,
+      "drive": "wheel_legged",
+      "launcher": "one_17mm",
+      "drones": 0,
+      "step_climb_m": 0.2
+    },
+    "step_climb_m": 0.2,
+    "referee_modules": [
+      "main_controller",
+      "power_management",
+      "light_bar",
+      "small_armor_x4",
+      "speed_17mm",
+      "video_transmitter",
+      "field_interaction",
+      "positioning",
+      "uv_charger",
+      "supercap_manager"
+    ],
+    "launcher": "one_17mm",
+    "muzzle_speed_mps": 24.6,
+    "season": "2027",
+    "deploy_allowed": false,
+    "charge_receiver": false,
+    "hero_profile": "ranged",
+    "seasons": {
+      "2026": {
+        "legal": false,
+        "role": "infantry",
+        "issues": [
+          {
+            "code": "season",
+            "zh": "仅在 2027 模拟对局开放",
+            "en": "2027 simulation only"
+          }
+        ]
+      },
+      "2027": {
+        "legal": true,
+        "role": "infantry",
+        "issues": []
+      }
+    },
+    "leg_type": "serial",
+    "hip_height_m": 0.178,
+    "leg_min_m": 0.12,
+    "leg_max_m": 0.3445,
+    "leg_nominal_m": 0.195,
+    "leg_speed_mps": 1.3,
+    "leg_stiffness_npm": 1615.1464285714285,
+    "leg_damping_nspm": 220,
+    "leg_passive_ratio": 0.2,
+    "jump_duration_s": 0.16,
+    "jump_thrust_gain": 2.9,
+    "jump_cooldown_s": 0.95,
+    "balance_kp_nm_per_rad": 180,
+    "balance_kd_nms_per_rad": 19,
+    "balance_torque_max_nm": 45,
+    "pitch_hold_rad": 0.12,
+    "pitch_recover_kp_nm_per_rad": 800,
+    "drive_slew_mps2": 18,
+    "drive_response_scale": 0.769,
+    "stand_torque_max_nm": 80,
+    "leg_holding_power_w": 18,
+    "leg_upper_m": 0.17,
+    "leg_lower_m": 0.2,
+    "armor_side_center_z_m": 0.168329371,
+    "hip_speed_rad_s": 8.0,
+    "self_right_delay_s": 0.4,
+    "self_right_torque_max_nm": 70,
+    "self_right_roll_torque_max_nm": 60,
+    "construction_inspection": {
+      "source": "built-in cardinal armor mounts; analytic chassis geometry; declared clearance cones",
+      "armor_geometry_sha256": "563497ea77b02334fdf7b6f8853cebceffd8938fa62d4445ce45d3fe08ec32c9",
+      "armor_mounts": [
+        {
+          "center_m": [
+            0.21862518408917975,
+            0.0,
+            0.28284700949612773
+          ],
+          "normal": [
+            0.9659258262890683,
+            0.0,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        },
+        {
+          "center_m": [
+            2.367396470822851e-17,
+            0.38662518408917973,
+            0.21784700949612773
+          ],
+          "normal": [
+            5.914589856893349e-17,
+            0.9659258262890683,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        },
+        {
+          "center_m": [
+            -0.21862518408917975,
+            2.6773863190781483e-17,
+            0.28284700949612773
+          ],
+          "normal": [
+            -0.9659258262890683,
+            1.1829179713786698e-16,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        },
+        {
+          "center_m": [
+            -7.102189412468552e-17,
+            -0.38662518408917973,
+            0.21784700949612773
+          ],
+          "normal": [
+            -1.7743769570680046e-16,
+            -0.9659258262890683,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        }
+      ],
+      "obstruction_boxes_m": []
+    },
+    "armor_side_mount_m": 0.376,
+    "initial_stats": {
+      "hp": 200,
+      "power_w": 45,
+      "max_heat": 40,
+      "cooling": 12,
+      "damage": 20,
+      "ammo": 0
+    },
+    "initial_stats_by_season": {
+      "2027": {
+        "hp": 200,
+        "power_w": 45,
+        "max_heat": 40,
+        "cooling": 12,
+        "damage": 20,
+        "ammo": 0
+      }
+    }
+  },
+  "skins": []
+}
