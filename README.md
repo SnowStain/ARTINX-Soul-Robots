@@ -20,6 +20,7 @@
 | [2712](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2712) | 华农26双臂魔改 | 原装 |
 | [2733](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2733) | 南方科技大学ARTINX 27 过洞步兵 | 原装 · URDF · .soulrig |
 | [2734](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2734) | 南京理工主动悬挂步兵 | 原装 |
+| [2734-urdf](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2734-urdf) | 南京理工国赛主动悬挂步兵 | 原装 · URDF · .soulrig · K 键联动 |
 | [2735](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2735) | 华东理工 ORIGIN 串联腿平衡步兵 | 原装 |
 | [2736](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2736) | 华农 Taurus 过洞步兵 | 原装 |
 | [2737](https://github.com/SnowStain/ARTINX-Soul-Robots/tree/2737) | 嘉庚 TCR 折叠全向步兵 | 原装 |

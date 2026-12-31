@@ -144,10 +144,25 @@
         "file": "hardware.json",
         "size": 4601,
         "sha256": "8fe7592ab972d367cbcc8815de0b1d8d97892b25edf3bc31fd943dfd6e72613d"
+      },
+      {
+        "file": "ARTINX-2734.zip",
+        "size": 3013142,
+        "sha256": "0218aa9e817791dd75f0453600f9b12cef25a4a3c126b1db3f5ce93d5e48f088"
+      },
+      {
+        "file": "ARTINX-2734.soulrig",
+        "size": 11468311,
+        "sha256": "65a103a8e8e4ca761289c65da68c2718fb156c82a4ba51e3b48a6355ba5b5333"
+      },
+      {
+        "file": "NJUST-2734-Optics-K.soulrig",
+        "size": 11468700,
+        "sha256": "d39cac3310e9f9557877535c553ce6042dfc7c5f5adc9d359337604e4d09dcdb"
       }
     ],
-    "branch": "2734",
-    "commit": "bc7f28ebd7f1ae61d09f6a05243feae549a0e8d9"
+    "branch": "2734-urdf",
+    "commit": "709d17a557ff3abab85a9b6d481e7ca7bb954e53"
   },
   {
     "version": 1,
