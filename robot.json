@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "嘉庚 TCR 折叠全向步兵",
+  "baseModel": 2737,
+  "asset": "TCR4.glb",
+  "files": [
+    {
+      "file": "TCR4.glb",
+      "size": 9897676,
+      "sha256": "2d1ee8237f56332c5275dca761713b84ed8cfd5dd4da78284d218af4c0e8b24c"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4075,
+      "sha256": "56521ef1a4bb2c96c5ae35af8c90de983aef63982d855c01f2273c78af0d986b"
+    }
+  ]
+}
