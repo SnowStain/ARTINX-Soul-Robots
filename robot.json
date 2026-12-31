@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "南京理工主动悬挂步兵 · 省赛 · 丝杆舵轮",
+  "baseModel": 2734,
+  "asset": "NJUSTProvincial.glb",
+  "files": [
+    {
+      "file": "NJUSTProvincial.glb",
+      "size": 26897820,
+      "sha256": "d2ce0b6e933de1332b4762b3d9355d143c732f38ffe5709350cfc506073c67c0"
+    },
+    {
+      "file": "hardware.json",
+      "size": 4402,
+      "sha256": "1405b50372d3a5ff76177c136d93adfd22fc855d8efc8eb0d941db8b43acf130"
+    }
+  ],
+  "skin": "njust-provincial"
+}
