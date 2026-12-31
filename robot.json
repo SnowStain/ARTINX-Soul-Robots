@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "南方科技大学ARTINX 27 平衡步兵",
+  "baseModel": 305,
+  "asset": "balance.glb",
+  "files": [
+    {
+      "file": "balance.glb",
+      "size": 11691364,
+      "sha256": "c93413682b9786803fa8817024cb323c4485ff2ae1a7f212c92c96bae777664f"
+    },
+    {
+      "file": "balance-three.glb",
+      "size": 12330796,
+      "sha256": "d7a032ec484d0114804bc04dc54dff1f171031d7914280979e783316f0a71db5"
+    },
+    {
+      "file": "hardware.json",
+      "size": 7160,
+      "sha256": "3201053171749040e9dacbbf5eec82fdcc102cd974fcd56d7097fbca85e268ed"
+    },
+    {
+      "file": "ARTINX-305-fit.zip",
+      "size": 3370345,
+      "sha256": "a40651ade180eae2e412dc10708009d554152c6e246d71d4b50816392bdca9c4"
+    },
+    {
+      "file": "ARTINX-305.soulrig",
+      "size": 11606027,
+      "sha256": "72c1b18c95fb7b86057b4c1fe0a4329a5eaa86790cbeec7a925451489ea7b925"
+    },
+    {
+      "file": "ARTINX-305.zip",
+      "size": 3370414,
+      "sha256": "069a404c8e4cc41731716c812dcc0e452fd9b028d710bf38387ea387e2c13173"
+    }
+  ]
+}

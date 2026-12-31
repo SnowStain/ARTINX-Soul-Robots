@@ -1,0 +1,285 @@
+{
+  "model": {
+    "slot": 305,
+    "role": "infantry",
+    "friction_wheels": 2,
+    "name": "南方科技大学ARTINX 27 平衡步兵",
+    "focus": "平衡步兵，双轮足跳跃、登阶与自行翻正",
+    "revision": "construction-2026-model-v2",
+    "asset": "/assets/rm27/balance.glb",
+    "bare_mass_kg": 19.8,
+    "referee_mass_kg": 3.25,
+    "mass_kg": 23.05,
+    "battery_wh": 200,
+    "voltage_v": 24,
+    "stowed_m": [
+      0.5,
+      0.56,
+      0.58
+    ],
+    "extended_m": [
+      0.74,
+      0.6,
+      0.8
+    ],
+    "chassis_size_m": [
+      0.42,
+      0.36,
+      0.12
+    ],
+    "ground_clearance_m": 0.035,
+    "com_m": [
+      0,
+      0,
+      0.28
+    ],
+    "wheelbase_m": 0,
+    "track_m": 0.5,
+    "wheel_radius_m": 0.06,
+    "wheel_width_m": 0.05,
+    "chassis_type": "wheel_legged",
+    "speed_reference_mps": 4.4,
+    "tire_friction": 1.0,
+    "lateral_friction_ratio": 1.0,
+    "drive_efficiency": 0.8,
+    "rolling_resistance": 0.015,
+    "drag_area_m2": 0.12,
+    "motor_force_max_n": 170,
+    "brake_force_max_n": 200,
+    "yaw_torque_max_nm": 9,
+    "velocity_gain_per_s": 4,
+    "yaw_gain_per_s": 5,
+    "suspension_rest_m": 0.2,
+    "suspension_travel_m": 0.16,
+    "suspension_static_compression_m": 0.018,
+    "suspension_stiffness_npm": 3140.563,
+    "suspension_damping_nspm": 168.159,
+    "inertia_kgm2": [
+      0.2766,
+      0.36649,
+      0.58777
+    ],
+    "supercap_nominal_j": 1800,
+    "supercap_max_current_a": 12,
+    "charge_receiver": true,
+    "coil_size_m": [
+      0.1,
+      0.1
+    ],
+    "coil_offset_m": [
+      0.21,
+      0,
+      0.16
+    ],
+    "hero_profile": "ranged",
+    "chassis_profile": "power",
+    "weapon_profile": "cooling",
+    "armor_count": 4,
+    "armor_width_m": 0.135,
+    "armor_height_m": 0.125,
+    "armor_center_z_m": 0.28,
+    "armor_inset_m": 0.032,
+    "armor_normal_to_up_deg": 75,
+    "armor_mount_offset_m": 0.03,
+    "armor_hit_face_offset_m": 0.011,
+    "turret_yaw_rate_rad_s": 6.5,
+    "turret_pitch_rate_rad_s": 2.5,
+    "pitch_limits_rad": [
+      -0.2617993878,
+      0.7853981634
+    ],
+    "muzzle_z_m": 0.47,
+    "muzzle_reach_m": 0.22,
+    "trigger_interval_s": 0.05,
+    "finish_gloss_gs": 20,
+    "contact_restitution": 0.08,
+    "source_status": "chosen wheel-legged parameters within the infantry envelope; balance and leg control are simulation choices, not rulebook",
+    "leg_type": "serial",
+    "hip_height_m": 0.3,
+    "leg_min_m": 0.12,
+    "leg_max_m": 0.35,
+    "step_climb_m": 0.2,
+    "leg_nominal_m": 0.21,
+    "leg_speed_mps": 1.3,
+    "leg_stiffness_npm": 1615.1464285714285,
+    "leg_damping_nspm": 220,
+    "leg_passive_ratio": 0.2,
+    "jump_duration_s": 0.16,
+    "jump_thrust_gain": 2.9,
+    "jump_cooldown_s": 0.95,
+    "balance_kp_nm_per_rad": 180,
+    "balance_kd_nms_per_rad": 19,
+    "balance_torque_max_nm": 45,
+    "pitch_hold_rad": 0.12,
+    "pitch_recover_kp_nm_per_rad": 800,
+    "drive_slew_mps2": 18,
+    "drive_response_scale": 0.769,
+    "stand_torque_max_nm": 80,
+    "coast_friction": 0.1,
+    "leg_holding_power_w": 18,
+    "leg_upper_m": 0.17,
+    "leg_lower_m": 0.2,
+    "armor_side_center_z_m": 0.215,
+    "hip_speed_rad_s": 8.0,
+    "self_right_delay_s": 0.4,
+    "self_right_torque_max_nm": 70,
+    "self_right_roll_torque_max_nm": 60,
+    "name_en": "I-L Serial-leg Self-righting Infantry",
+    "focus_en": "Full-turn hip joints flip it back upright after a fall",
+    "deploy_allowed": false,
+    "transform_allowed": false,
+    "arm_count": 0,
+    "rotor_count": 0,
+    "capabilities": {
+      "deployment": false,
+      "transformation": false,
+      "jump": true,
+      "self_righting": true,
+      "tunnel": false,
+      "arms": 0,
+      "drive": "wheel_legged",
+      "step_climb_m": 0.2
+    },
+    "seasons": {
+      "2026": {
+        "legal": true,
+        "role": "infantry",
+        "issues": []
+      },
+      "2027": {
+        "legal": true,
+        "role": "infantry",
+        "issues": []
+      }
+    },
+    "construction_inspection": {
+      "source": "built-in cardinal armor mounts; analytic chassis geometry; declared clearance cones",
+      "armor_geometry_sha256": "563497ea77b02334fdf7b6f8853cebceffd8938fa62d4445ce45d3fe08ec32c9",
+      "armor_mounts": [
+        {
+          "center_m": [
+            0.21862518408917975,
+            0.0,
+            0.28284700949612773
+          ],
+          "normal": [
+            0.9659258262890683,
+            0.0,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        },
+        {
+          "center_m": [
+            2.367396470822851e-17,
+            0.38662518408917973,
+            0.21784700949612773
+          ],
+          "normal": [
+            5.914589856893349e-17,
+            0.9659258262890683,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        },
+        {
+          "center_m": [
+            -0.21862518408917975,
+            2.6773863190781483e-17,
+            0.28284700949612773
+          ],
+          "normal": [
+            -0.9659258262890683,
+            1.1829179713786698e-16,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        },
+        {
+          "center_m": [
+            -7.102189412468552e-17,
+            -0.38662518408917973,
+            0.21784700949612773
+          ],
+          "normal": [
+            -1.7743769570680046e-16,
+            -0.9659258262890683,
+            0.25881904510252074
+          ],
+          "edge_tilt_deg": 0,
+          "unobstructed_cone_deg": {
+            "lower": 105,
+            "upper": 120,
+            "left": 145,
+            "right": 145
+          }
+        }
+      ],
+      "obstruction_boxes_m": []
+    },
+    "armor_side_mount_m": 0.376,
+    "initial_stats": {
+      "hp": 150,
+      "power_w": 60,
+      "max_heat": 40,
+      "cooling": 12,
+      "damage": 20,
+      "ammo": 0
+    },
+    "initial_stats_by_season": {
+      "2026": {
+        "hp": 150,
+        "power_w": 60,
+        "max_heat": 40,
+        "cooling": 12,
+        "damage": 20,
+        "ammo": 0
+      },
+      "2027": {
+        "hp": 200,
+        "power_w": 45,
+        "max_heat": 40,
+        "cooling": 12,
+        "damage": 20,
+        "ammo": 0
+      }
+    }
+  },
+  "skins": [
+    {
+      "id": "balance",
+      "name": "南方科技大学ARTINX 27 平衡步兵",
+      "base_model": 305,
+      "forward": "+x",
+      "asset": "/assets/rm27/balance.glb",
+      "builtin": true
+    },
+    {
+      "id": "balance-three",
+      "name": "南方科技大学ARTINX 27 平衡步兵 · 三摩擦",
+      "base_model": 305,
+      "forward": "+x",
+      "asset": "/assets/rm27/balance-three.glb",
+      "friction_wheels": 3,
+      "builtin": true
+    }
+  ]
+}
